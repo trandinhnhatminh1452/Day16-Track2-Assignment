@@ -23,3 +23,8 @@ terraform.rc
 # Python local artifacts
 .venv/
 __pycache__/
+
+# Personal workspace files (output/aws holds the account ID)
+.vscode/
+tmp/
+output/aws/
